@@ -31,7 +31,7 @@
 </picture>
 
 <p align="center">
-  <a href="https://portfolio-puce-nu-45.vercel.app">Portfolio</a> ·
+  <a href="https://mananbatraa.vercel.app">Portfolio</a> ·
   <a href="https://www.linkedin.com/in/mananbatra03">LinkedIn</a> ·
   <a href="https://github.com/mananbatraa?tab=repositories">All repositories</a>
 </p>
