@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-03T09:13:02+00:00",
- "total": 243,
+ "generated": "2026-12-03T19:29:45+00:00",
+ "total": 256,
  "days": [
   [
    "2025-11-30",
@@ -1476,7 +1476,7 @@
   ],
   [
    "2026-12-03",
-   2
+   15
   ]
  ],
  "repos": 31,
@@ -1494,12 +1494,12 @@
   ],
   [
    "Go",
-   509076,
+   699147,
    "#00ADD8"
   ],
   [
    "JavaScript",
-   57559,
+   65444,
    "#f1e05a"
   ],
   [
@@ -1596,7 +1596,10 @@
    "Go",
    "#00ADD8"
   ],
-  "event-order-pipeline": null,
+  "event-order-pipeline": [
+   "Go",
+   "#00ADD8"
+  ],
   "hybrid-rag-search": null,
   "otel-observability-stack": null,
   "double-entry-ledger-api": null,
