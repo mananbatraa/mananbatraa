@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-07T20:52:40+00:00",
- "total": 342,
+ "generated": "2026-12-08T19:37:20+00:00",
+ "total": 360,
  "days": [
   [
    "2025-12-07",
@@ -1464,20 +1464,24 @@
   ],
   [
    "2026-12-07",
-   13
+   17
+  ],
+  [
+   "2026-12-08",
+   14
   ]
  ],
- "repos": 31,
+ "repos": 28,
  "stars": 0,
  "languages": [
   [
    "Python",
-   1508873,
+   1512444,
    "#3572A5"
   ],
   [
    "Go",
-   1003640,
+   1089739,
    "#00ADD8"
   ],
   [
@@ -1487,7 +1491,7 @@
   ],
   [
    "JavaScript",
-   67577,
+   40154,
    "#f1e05a"
   ],
   [
@@ -1502,12 +1506,6 @@
   ]
  ],
  "primary": {
-  "Dataset_Lab1": null,
-  "DATASET-DA-2": null,
-  "portfolio": [
-   "JavaScript",
-   "#f1e05a"
-  ],
   "phishing_detector": [
    "Jupyter Notebook",
    "#DA5B0B"
