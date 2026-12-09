@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-08T19:37:20+00:00",
- "total": 360,
+ "generated": "2026-12-09T22:35:03+00:00",
+ "total": 384,
  "days": [
   [
    "2025-12-07",
@@ -1468,7 +1468,11 @@
   ],
   [
    "2026-12-08",
-   14
+   18
+  ],
+  [
+   "2026-12-09",
+   20
   ]
  ],
  "repos": 28,
@@ -1476,12 +1480,12 @@
  "languages": [
   [
    "Python",
-   1512444,
+   1653794,
    "#3572A5"
   ],
   [
    "Go",
-   1089739,
+   1140986,
    "#00ADD8"
   ],
   [
@@ -1496,12 +1500,12 @@
   ],
   [
    "Go Template",
-   2856,
+   5977,
    "#00ADD8"
   ],
   [
    "Mako",
-   580,
+   1085,
    "#7e858d"
   ]
  ],
@@ -1599,7 +1603,10 @@
    "Go",
    "#00ADD8"
   ],
-  "double-entry-ledger-api": null,
+  "double-entry-ledger-api": [
+   "Python",
+   "#3572A5"
+  ],
   "mini-container-runtime": null,
   "offline-first-sync-pwa": null,
   "issue-triage-agent": null
