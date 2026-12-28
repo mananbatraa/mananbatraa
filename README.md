@@ -21,7 +21,7 @@
   <a href="https://github.com/dgupta98/NueroChallange"><picture><source media="(prefers-color-scheme: dark)" srcset="cards/project-2-dark.svg"><img alt="Step Cards (team project)" src="cards/project-2-light.svg" width="49.3%"></picture></a>
   <a href="https://github.com/mananbatraa/raft-kv-store"><picture><source media="(prefers-color-scheme: dark)" srcset="cards/project-3-dark.svg"><img alt="raft-kv-store" src="cards/project-3-light.svg" width="49.3%"></picture></a>
   <a href="https://github.com/mananbatraa/llm-eval-platform"><picture><source media="(prefers-color-scheme: dark)" srcset="cards/project-4-dark.svg"><img alt="llm-eval-platform" src="cards/project-4-light.svg" width="49.3%"></picture></a>
-  <a href="https://github.com/mananbatraa/pyspark-data-engineering-pipeline"><picture><source media="(prefers-color-scheme: dark)" srcset="cards/project-5-dark.svg"><img alt="pyspark-data-engineering-pipeline" src="cards/project-5-light.svg" width="49.3%"></picture></a>
+  <a href="https://github.com/mananbatraa/issue-triage-agent"><picture><source media="(prefers-color-scheme: dark)" srcset="cards/project-5-dark.svg"><img alt="issue-triage-agent" src="cards/project-5-light.svg" width="49.3%"></picture></a>
   <a href="https://github.com/mananbatraa/event-order-pipeline"><picture><source media="(prefers-color-scheme: dark)" srcset="cards/project-6-dark.svg"><img alt="event-order-pipeline" src="cards/project-6-light.svg" width="49.3%"></picture></a>
 </p>
 
